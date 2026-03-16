@@ -8,18 +8,18 @@ spec:
       spec:
          resources:
             requests:
-              memory: "64Mi"
-              cpu: "125m"
+               memory: "64Mi"
+               cpu: "125m"
             limits:
-              memory: "1024Mi"
-              cpu: "500m"
+               memory: "1024Mi"
+               cpu: "500m"
          volumeClaimTemplates:
             storageClassName: longhorn
             resources:
                requests:
-                  storage: 20Mi
+                  storage: 200Mi
             accessModes:
-               - ReadWriteOnce
+             - ReadWriteOnce
          replicas: 3
    listenersServiceTemplate:
       spec:
